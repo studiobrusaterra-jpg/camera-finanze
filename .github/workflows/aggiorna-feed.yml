@@ -24,7 +24,12 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Leggi la Camera e genera i feed
+        continue-on-error: true
         run: python camera_feed.py
+
+      - name: Leggi InfoCuria e genera il feed IVA
+        continue-on-error: true
+        run: python curia_iva.py
 
       - name: Salva i feed aggiornati
         run: |
