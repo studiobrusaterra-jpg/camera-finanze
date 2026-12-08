@@ -10,7 +10,7 @@
    "celex": "62026CJ0167",
    "stato": "Causa conclusa",
    "norme_naz": "",
-   "raccolta": false,
+   "raccolta": true,
    "visto": "2026-12-03T15:32:50+00:00"
   },
   "C/0167/26/00000000RX/01/P/01-3515504": {
@@ -23,7 +23,7 @@
    "celex": "62026CC0167",
    "stato": "Causa conclusa",
    "norme_naz": "",
-   "raccolta": false,
+   "raccolta": true,
    "visto": "2026-12-03T15:32:50+00:00"
   },
   "C/0565/24/00000000RP/01/P/01-3515616": {
@@ -114,7 +114,7 @@
    "celex": "",
    "stato": "Causa conclusa",
    "norme_naz": "",
-   "raccolta": false,
+   "raccolta": true,
    "visto": "2026-12-03T15:32:50+00:00"
   },
   "C/0072/24/00000000RP/01/P/01-3442266": {
