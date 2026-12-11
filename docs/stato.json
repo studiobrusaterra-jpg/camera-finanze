@@ -503,6 +503,21 @@
     ]
    ],
    "visto": "2026-12-02T14:38:16+00:00"
+  },
+  "seduta-2026-12-10-com06": {
+   "data": "2026-12-10",
+   "etichetta": "Giovedì 10 dicembre 2026",
+   "riunite": "",
+   "indice": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=bollettini&tipoDoc=indice&conTitoli=true&anno=2026&mese=12&giorno=10&view=filtered&idCommissione=06",
+   "allegato": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=bollettini&tipoDoc=allegato&anno=2026&mese=12&giorno=10&view=filtered&idCommissione=06",
+   "pdf": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=bollettini&tipoDoc=pdf&anno=2026&mese=12&giorno=10&file=leg.19.bol0777.data20261210.com06",
+   "punti": [
+    [
+     "Sede Consultiva",
+     "DL 193/2026: Disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca. C. 3212 Governo, approvato dal Senato. (Parere alle Commissioni riunite IX e XIII) (Esame, ai sensi dell'articolo 73, comma 1-bis, del Regolamento, per gli aspetti attinenti alla materia tributaria, e conclusione - Parere favorevole);"
+    ]
+   ],
+   "visto": "2026-12-11T08:40:23+00:00"
   }
  }
 }
