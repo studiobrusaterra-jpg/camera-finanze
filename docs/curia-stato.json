@@ -73,7 +73,7 @@
    "nome": "Isolanti Group",
    "ecli": "ECLI:EU:C:2026:480",
    "celex": "62025CC0308",
-   "stato": "Causa pendente",
+   "stato": "Causa conclusa",
    "norme_naz": "",
    "raccolta": false,
    "visto": "2026-12-03T15:32:50+00:00"
@@ -779,6 +779,19 @@
    "norme_naz": "",
    "raccolta": true,
    "visto": "2026-12-03T15:32:50+00:00"
+  },
+  "C/0308/25/00000000RP/01/P/01-3559663": {
+   "id": "C/0308/25/00000000RP/01/P/01-3559663",
+   "data": "2026-12-17",
+   "tipo": "Sentenza",
+   "causa": "C-308/25",
+   "nome": "Isolanti Group",
+   "ecli": "ECLI:EU:C:2026:1127",
+   "celex": "62025CJ0308",
+   "stato": "Causa conclusa",
+   "norme_naz": "",
+   "raccolta": false,
+   "visto": "2026-12-17T13:50:02+00:00"
   }
  }
 }
